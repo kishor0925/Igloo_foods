@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Igloo Foods</title>
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        /**Home***/
+        body {
+            background-image: url(image/bg1.jpg);
+            background-attachment: fixed;
+        }
+
+        #Home {
+            width: 100%;
+            height: 100vh;
+
+        }
+
+        /* NAVBAR */
+        #Home .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 1px 2px 5px rgba(9, 11, 9, 0.5);
+            font-size: 15px;
+            font-family: cursive;
+            padding: 10px 40px;
+        }
+
+        #Home .nav img {
+            width: 100px;
+        }
+
+        #Home .nav ul {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        #Home .nav ul li a {
+            color: black;
+            text-decoration: none;
+
+        }
+
+        /* MAIN SECTION */
+        .main {
+            display: flex;
+            padding: 80px 100px;
+            gap: 60px;
+            font-family: cursive;
+
+        }
+
+        .home-text {
+            max-width: 50%;
+        }
+
+        .home-text h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .home-text p {
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 40px;
+        }
+
+        .button1 button {
+            padding: 15px 30px;
+            font-size: 16px;
+            border-radius: 25px;
+            border: none;
+            background-color: thistle;
+            cursor: pointer;
+        }
+
+        .main .home-img img {
+            height: 520px;
+            width: 600px;
+        }
+
+        .Foods {
+            color: orange;
+            font-size: 50px;
+        }
+
+        /**********************/
+
+
+        /**********About****************/
+        #About {
+            width: 100%;
+            height: 100vh;
+        }
+
+        .about {
+            display: flex;
+            font-family: cursive;
+        }
+
+        .about .about-img img {
+            height: 600px;
+            width: 650px;
+        }
+
+        .about .about-info h1 {
+            color: orange;
+            font-size: 65px;
+        }
+
+        .about .about-info h2 {
+            margin-top: 25px;
+            font-size: 30px;
+        }
+
+        .about .about-info p {
+            margin-top: 25px;
+            letter-spacing: 1.5px;
+            line-height: 25px;
+            word-spacing: 10px;
+        }
+
+        .about .about-info .button2 button {
+            padding: 15px 30px;
+            font-size: 16px;
+            border-radius: 25px;
+            border: none;
+            background-color: thistle;
+            cursor: pointer;
+            margin-top: 25px;
+        }
+
+        .choose {
+            color: orange;
+            font-size: 50px;
+        }
+
+        /**************menu grid*************/
+        #Menu {
+            padding: 10px;
+            text-align: center;
+        }
+
+        #Menu h1 {
+            font-size: 48px;
+            margin-bottom: 50px;
+        }
+
+        #Menu h1 span {
+            color: #f5b400;
+            border-bottom: 3px solid #f5b400;
+        }
+
+        /* GRID */
+        .menu-cards {
+            max-width: 1400px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        /* CARD */
+        .card {
+            background: #fff;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+            padding: 20px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            margin: 15px 0;
+            color: #f5b400;
+        }
+
+        .card p {
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+        }
+
+        /* STARS */
+        .stars {
+            color: #f5b400;
+            font-size: 18px;
+            margin: 10px 0;
+        }
+
+        /* BUTTON */
+        .card button {
+            padding: 15px 30px;
+            font-size: 16px;
+            border-radius: 25px;
+            border: none;
+            background-color: thistle;
+            cursor: pointer;
+
+        }
+
+        .card button:hover {
+            background: #f5b400;
+            color: #000;
+        }
+
+        /********review ****/
+        #Review>h1 {
+            text-align: center;
+            font-family: cursive;
+            font-size: 50px;
+            margin-top: 25px;
+            padding: 25px;
+        }
+
+        #Review span {
+            text-decoration: underline;
+            color: #f5b400;
+        }
+
+        #Review .review-page {
+            display: grid;
+            max-width: 1400px;
+            margin: auto;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        #Review .review-page .review-cards {
+            background: #fff;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+            padding: 20px;
+            text-align: center;
+        }
+
+        #Review .review-page .review-cards img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        #Review .review-page .review-name {
+            font-size: 25px;
+            margin: 20px;
+            font-weight: bolder;
+        }
+
+        #Review .review-page .review-info {
+            font-size: 15px;
+            text-align: justify;
+        }
+
+        #Review .review-page .review-cards svg {
+            color: pink;
+            cursor: pointer;
+        }
+
+
+        /**Order Page**/
+
+        #Order {
+            width: 100%;
+            min-height: 100vh;
+            background-image: url(image/bg2.jpg);
+        }
+
+        #Order h1 {
+            text-align: center;
+            margin: 40px;
+            font-size: 40px;
+            font-family: cursive;
+        }
+
+        #Order span {
+            color: orange;
+            text-decoration: underline;
+        }
+
+        #Order .order-page {
+            max-width: 1400px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .order-page-img img {
+            width: 80%;
+            max-width: 80vh;
+            object-fit: cover;
+        }
+
+        .order-page-table table {
+            width: 100%;
+            border-spacing: 20px;
+        }
+
+        .order-page-table label {
+            display: block;
+            padding: 10px auto;
+            font-size: 25px;
+        }
+
+        .order-page-table input {
+            border: 2px solid teal;
+            font-size: 25px;
+            margin: 5px;
+            padding: 10px;
+
+        }
+
+        .order-page button {
+            padding: 15px 30px;
+            font-size: 16px;
+            border-radius: 25px;
+            border: none;
+            background-color: thistle;
+            cursor: pointer;
+        }
+
+        /***Footer***/
+
+        #Contact {
+            background-color: #2f2626;
+            width: 100%;
+
+        }
+
+        .footer {
+            max-width: 1400px;
+            margin: auto;
+            padding: 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            color: beige;
+            gap: 40px;
+        }
+
+        .footer-heading {
+            margin-bottom: 15px;
+        }
+
+        #Contact .quick-link p a {
+            text-decoration: none;
+            color: beige;
+        }
+
+        .copyrights {
+            text-align: center;
+            background-color: #2f2626;
+            color: beige;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section id="Home">
+
+        <!-- NAVBAR -->
+        <nav class="nav">
+            <img src="image/logo.png" alt="logo">
+
+            <ul>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Menu">Menu</a></li>
+                <li><a href="#Review">Review</a></li>
+                <li><a href="#Order">Order</a></li>
+                <li><a href="#Contact">Contact-us</a></li>
+            </ul>
+
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <div class="main">
+
+            <div class="home-text">
+                <h1>Igloo <span class="Foods">Foods</span> — The Taste You Deserve</h1>
+
+                <p>
+                    Igloo Foods is a contemporary restaurant dedicated to serving fresh, hygienic, and premium-quality
+                    dishes
+                    to our lovely customers. Every meal is prepared with care, passion, and authentic flavors to ensure
+                    a
+                    delightful dining experience. We believe in combining great taste with great service — offering a
+                    warm
+                    ambiance, friendly hospitality, and a menu crafted to satisfy every food lover.
+                </p>
+
+                <div class="button1">
+                    <button type="button">Order Now</button>
+                </div>
+            </div>
+
+            <div class="home-img">
+                <img src="image/main_img.png" alt="food image">
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="About">
+        <div class="about">
+
+            <div class="about-img">
+                <img src="image/Food-Plate.png" alt="food">
+            </div>
+
+
+            <div class="about-info">
+                <h1>About Us</h1>
+                <h2>why <span class="choose">choose</span> us</h2>
+                <p>Igloo Foods is committed to delivering high-quality, fresh, and delicious food products that bring
+                    great taste and trust to every home.
+                    With a strong focus on hygiene, quality ingredients, and modern processing methods, Igloo Foods
+                    ensures that every product meets the highest standards of safety and flavor.
+                </p>
+                <p>
+                    From carefully sourced raw materials to efficient distribution, Igloo Foods follows a customer-first
+                    approach.
+                    Our goal is to provide affordable, nutritious, and tasty food options while continuously innovating
+                    to meet the changing needs of our customers.
+                </p>
+                <div class="button2">
+                    <button type="button">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--------------------------------->
+    <section id="Menu">
+        <h1>Our <span>Menu</span></h1>
+
+        <div class="menu-cards">
+
+            <div class="card">
+                <img src="image/buger.jpg" alt="">
+                <h2>Burger</h2>
+                <p>
+                    Our burgers are made with fresh ingredients, soft buns, and perfectly seasoned patties to deliver a
+                    rich and satisfying taste in every bite.
+                </p>
+                <h3>$20.00</h3>
+                <div class="stars">★★★★★</div>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="image/pasta.jpg" alt="">
+                <h2>Pasta</h2>
+
+                <p>
+                    Our pasta is prepared with rich sauces, fresh ingredients, and perfectly cooked noodles to give a
+                    creamy, flavorful, and comforting taste.
+                </p>
+                <h3>$20.00</h3>
+                <div class="stars">★★★★★</div>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="image/lasagna.webp" alt="">
+                <h2>Lasagna</h2>
+                <p>
+                    Our lasagna is layered with rich sauce, creamy cheese, and perfectly cooked pasta sheets, baked to
+                    deliver a warm and satisfying flavor in every bite.
+                </p>
+                <h3>$20.00</h3>
+                <div class="stars">★★★★★</div>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="image/chocolate_Drink.jpg" alt="">
+                <h2>Drink</h2>
+                <p>
+                    Our drinks are freshly prepared to keep you refreshed, offering the perfect balance of flavor,
+                    chill, and satisfaction with every sip.
+                </p>
+                <h3>$20.00</h3>
+                <div class="stars">★★★★★</div>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="image/pizza.jpg" alt="">
+                <h2>pizza</h2>
+                <p>
+                    Our pizzas are made with a crispy base, rich sauce, baked to
+                    perfection for a delicious and satisfying taste.
+                </p>
+                <h3>$20.00</h3>
+                <div class="stars">★★★★★</div>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="image/Hot_dog.jpg" alt="">
+                <h2>Hot Dog</h2>
+
+                <p>
+                    Our hotdogs are served with soft buns, juicy sausages, and flavorful toppings, delivering a tasty
+                    and filling bite every time.
+                </p>
+                <h3>$20.00</h3>
+                <div class="stars">★★★★★</div>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="image/juse.jpg" alt="">
+                <h2>juice</h2>
+
+                <p>
+                    Our juices are made from fresh fruits, blended to perfection to give a natural, refreshing, and
+                    healthy taste in every sip.
+                </p>
+                <h3>$20.00</h3>
+                <div class="stars">★★★★★</div>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="image/biryani.webp" alt="">
+                <h2>Biriyani</h2>
+                <p>
+                    Our biriyani is slow-cooked with  tender meat, delivering an
+                    authentic and mouth-watering flavor in every serving.
+                </p>
+                <h3>$20.00</h3>
+                <div class="stars">★★★★★</div>
+                <button>Order Now</button>
+            </div>
+
+
+            <div class="card">
+                <img src="image/chocolate.jpg" alt="">
+                <h2>chocolate</h2>
+                <p>
+                    Our chocolates are crafted with rich cocoa and premium ingredients, delivering a smooth, creamy, and
+                    irresistible sweetness in every bite.
+                </p>
+                <h3>$20.00</h3>
+                <div class="stars">★★★★★</div>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="image/ice_cream.jpg" alt="">
+                <h2>Ice cream</h2>
+                <p>
+                    Our ice creams are made with rich flavors and creamy textures, offering a cool, refreshing, and
+                    delightful treat in every scoop.
+                </p>
+                <h3>$20.00</h3>
+                <div class="stars">★★★★★</div>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="image/Spanchi.jpg" alt="">
+                <h2>Spanchi</h2>
+                <p>
+                    Our sandwiches are made with fresh bread, tasty fillings, and balanced flavors,
+                    healthy, and satisfying bite.
+                </p>
+                <h3>$20.00</h3>
+                <div class="stars">★★★★★</div>
+                <button>Order Now</button>
+            </div>
+
+
+            <div class="card">
+                <img src="image/sandwich.jpg" alt="">
+                <h2>sandwich</h2>
+                <p>
+                    Our sandwiches are prepared with fresh bread, flavorful fillings, and quality ingredients to give a
+                    tasty and satisfying meal anytime.
+                </p>
+                <h3>$20.00</h3>
+                <div class="stars">★★★★★</div>
+                <button>Order Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!---Review-->
+
+    <section id="Review">
+        <h1>Customer <span>Review</span></h1>
+        <div class="review-page">
+
+
+            <div class="review-cards">
+                <img src="image/jana.jpeg" alt="">
+                <div class="review-name">Jana N</div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-facebook-icon lucide-facebook">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-instagram-icon lucide-instagram">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+                <div class="stars">★★★★★</div>
+                <div class="review-info">
+                    <p>
+                        Customers love Igloo Foods for its delicious taste, quality ingredients, and quick service,
+                        making every visit a satisfying and memorable experience.
+                    </p>
+                </div>
+            </div>
+
+            <div class="review-cards">
+                <img src="image/dhanush.jpeg" alt="">
+                <div class="review-name">Dhanushkumar</div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-facebook-icon lucide-facebook">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-instagram-icon lucide-instagram">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+                <div class="stars">★★★★★</div>
+                <div class="review-info">
+                    <p>
+                        Igloo Foods has earned the trust of customers with its consistent quality, great flavors, and
+                        friendly service that keeps people coming back again.
+                    </p>
+                </div>
+            </div>
+
+            <div class="review-cards">
+                <img src="image/akash.jpeg" alt="">
+                <div class="review-name">Akash S</div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-facebook-icon lucide-facebook">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-instagram-icon lucide-instagram">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+                <div class="stars">★★★★★</div>
+                <div class="review-info">
+                    <p>Nice place to chill with your loved onces not only dishes they are maintaining good and clean
+                        vibe infrastructure</p>
+                </div>
+            </div>
+
+            <div class="review-cards">
+                <img src="image/kishor.jpeg" alt="">
+                <div class="review-name">Kishor M</div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-facebook-icon lucide-facebook">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-instagram-icon lucide-instagram">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+                <div class="stars">★★★★★</div>
+                <div class="review-info">
+                    <p>Had a wonderfull dishes and good infrastructure to spend time with your loved onces</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="Order">
+        <h1>Order <span>Now</span></h1>
+        <div class="order-page">
+
+            <div class="order-page-img">
+                <img src="image/order_image.png" alt="">
+            </div>
+
+            <div class="order-page-table">
+                <table>
+                    <tr>
+                        <td>
+                            <label for="name">Name</label>
+                            <input type="text" name="name" id="">
+                        </td>
+                        <td>
+                            <label for="email">Email</label>
+                            <input type="email" name="email" id="">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="number">Number</label>
+                            <input type="tel" name="number">
+                        </td>
+                        <td>
+                            <label for="How-much">Item</label>
+                            <input type="text" name="How-much">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="number">Your-Order</label>
+                            <input type="number" name="number">
+                        </td>
+                        <td>
+                            <label for="Address">Address</label>
+                            <input type="text" name="How-much">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <button>Order Now</button>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="Contact">
+        <div class="footer">
+            <div class="Location">
+                <h1 class="footer-heading">Location</h1>
+                <p>Coimbatore</p>
+                <p>Dindigul</p>
+                <p>Namakkal</p>
+                <p>Tiruppur</p>
+            </div>
+            <div class="quick-link">
+                <h1 class="footer-heading">Quick-links</h1>
+                <p><a href="#Home">Home</a></p>
+                <p><a href="#About">About</a></p>
+                <p><a href="#Menu">Menu</a></p>
+                <p><a href="#Review">Review</a></p>
+                <p><a href="#Order">Order</a></p>
+                <p><a href="#Contact">Contact</a></p>
+            </div>
+            <div class="contact">
+                <h1 class="footer-heading">Contact</h1>
+                <p>+91 9952210356</p>
+                <p>+91 9652855648</p>
+                <p>kishor@gmail.com</p>
+                <p>igloofoods@gmail.com</p>
+            </div>
+            <div class="ser">
+                <h1 class="footer-heading">Our-services</h1>
+                <p>Fast Delivery</p>
+                <p>Easy Payments</p>
+                <p>24 * 7 Services</p>
+            </div>
+
+            <div class="follow">
+                <h1 class="footer-heading">Follow-Us</h1>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-facebook-icon lucide-facebook">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-instagram-icon lucide-instagram">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="copyrights">
+        <h3>Designed, Coded, and Developed by Kishor M</h3>
+        <h3>Igloo food © 2025 All Rights Reserved.</h3>
+    </section>
+
+</body>
+</html>
